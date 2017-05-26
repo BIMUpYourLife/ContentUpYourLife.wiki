@@ -1,4 +1,4 @@
-- [# Home](https://github.com/BIMUpYourLife/ContentUpYourLife/wiki)
+- [Home](https://github.com/BIMUpYourLife/ContentUpYourLife/wiki)
 ---
-- ## Content
+- ### Content
 - [Adding content](https://github.com/BIMUpYourLife/ContentUpYourLife/wiki/Adding-content)
