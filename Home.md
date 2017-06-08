@@ -1,6 +1,6 @@
-Welcome to the ContentUpYourLife wiki!
+Willkommen zum ContentUpYourLife wiki!
 
-This will be the central description of
+Hier finden sie die zentrale Doku zu:
 - approaches implemented in our content
 - thoughts and ideas behind the content items
 - howto add your content to the repository
